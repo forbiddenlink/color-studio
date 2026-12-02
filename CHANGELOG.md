@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/forbiddenlink/color-studio/compare/v1.2.2...v1.2.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** patch transitive http-proxy-middleware ([#126](https://github.com/forbiddenlink/color-studio/issues/126)) ([7e610f7](https://github.com/forbiddenlink/color-studio/commit/7e610f7d222629292e255e10460b0b0b5662b9a9))
+
 ## [1.2.2](https://github.com/forbiddenlink/color-studio/compare/v1.2.1...v1.2.2) (2026-11-27)
 
 
