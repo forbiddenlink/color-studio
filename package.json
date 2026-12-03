@@ -16,6 +16,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "@sentry/browser": "^11.18.0",
     "culori": "^4.0.2",
     "posthog-js": "^1.422.5",
     "webpack": "^5.110.2",
