@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/forbiddenlink/color-studio/compare/v1.2.3...v1.3.0) (2026-12-03)
+
+
+### Features
+
+* add Sentry error reporting ([#128](https://github.com/forbiddenlink/color-studio/issues/128)) ([cfa30a9](https://github.com/forbiddenlink/color-studio/commit/cfa30a931bad3307f0e2c6a556aec3fc36485c2f))
+
 ## [1.2.3](https://github.com/forbiddenlink/color-studio/compare/v1.2.2...v1.2.3) (2026-12-02)
 
 
