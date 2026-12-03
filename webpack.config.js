@@ -16,6 +16,7 @@ module.exports = {
       'process.env.POSTHOG_KEY': JSON.stringify(
         env.NEXT_PUBLIC_POSTHOG_KEY || process.env.POSTHOG_KEY || ''
       ),
+      'process.env.SENTRY_DSN': JSON.stringify(process.env.SENTRY_DSN || ''),
       'process.env.POSTHOG_HOST': JSON.stringify(
         env.NEXT_PUBLIC_POSTHOG_HOST || process.env.POSTHOG_HOST || ''
       ),

@@ -20,6 +20,7 @@ import {
   themeToCss,
   themeToDtcg,
 } from './lib/palette-tools.js'
+import { initSentry } from './lib/sentry.js'
 
 const POSTHOG_KEY = process.env.POSTHOG_KEY || ''
 const POSTHOG_HOST = process.env.POSTHOG_HOST || ''
@@ -35,6 +36,9 @@ if (POSTHOG_KEY) {
     console.warn('PostHog analytics failed to initialize:', e)
   }
 }
+
+// Error reporting loads after startup and stays off unless SENTRY_DSN is set.
+window.setTimeout(initSentry, 1500)
 
 // DOM Elements
 const hexInput = document.getElementById('hexInput')
