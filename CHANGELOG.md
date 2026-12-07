@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/forbiddenlink/color-studio/compare/v1.3.0...v1.3.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **release:** request workflows permission on the release app token ([#134](https://github.com/forbiddenlink/color-studio/issues/134)) ([0a31929](https://github.com/forbiddenlink/color-studio/commit/0a319298b1a9836708632fcfd6924ce224070f2e))
+
 ## [1.3.0](https://github.com/forbiddenlink/color-studio/compare/v1.2.3...v1.3.0) (2026-12-03)
 
 
