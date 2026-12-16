@@ -1,0 +1,11 @@
+# Color Studio
+
+> Build a color palette, check it for contrast and color vision, and export it as code for CSS, Tailwind, shadcn/ui and more.
+
+Runs entirely in the browser. Features include six harmony schemes, OKLCH editing, WCAG 2 and APCA contrast grids, color vision simulation, gradients, and extracting colors from an image without uploading it.
+
+## App
+- [Color Studio](https://color-studio-mu.vercel.app/): the palette builder, contrast checker and exporter
+
+## Optional
+- [Source on GitHub](https://github.com/forbiddenlink/color-studio): code and README
