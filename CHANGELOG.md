@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.0](https://github.com/forbiddenlink/color-studio/compare/v1.3.1...v1.4.0) (2026-12-16)
+
+
+### Features
+
+* **seo:** add llms.txt for AI search ([#139](https://github.com/forbiddenlink/color-studio/issues/139)) ([91556b4](https://github.com/forbiddenlink/color-studio/commit/91556b460a722510df8cc1a491085f605ff3786f))
+
+
+### Bug Fixes
+
+* **deps:** patch vite and semver advisories ([#141](https://github.com/forbiddenlink/color-studio/issues/141)) ([cf4804e](https://github.com/forbiddenlink/color-studio/commit/cf4804ee4f1ff06fa6ebb7a0061e6e7f9fb03e86))
+
 ## [1.3.1](https://github.com/forbiddenlink/color-studio/compare/v1.3.0...v1.3.1) (2026-12-07)
 
 
