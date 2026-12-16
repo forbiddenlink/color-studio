@@ -12,7 +12,7 @@ overrides:
   "ajv": ">=8.18.0 <9"
   "minimatch": ">=3.1.4 <4"
   "serialize-javascript": ">=7.0.5 <8"
-  "vite": ">=8.0.5 <9"
+  "vite": ">=8.3.7 <9"
   "protobufjs": "^7.6.1"
   "dompurify": ">=3.4.13 <4"
   "follow-redirects": ">=1.16.0 <2"
@@ -29,6 +29,7 @@ overrides:
   "compression@1": ">=1.8.2 <2.0.0"
   "http-proxy-middleware": ">=4.2.2 <5"
   "ws": ">=8.23.0 <9"
+  "semver@7": ">=7.8.6 <8"
 
 # picomatch ReDoS, no patched release as of 2026-11-18; dev tooling only. Remove once picomatch > 4.0.7 ships.
 auditConfig:
