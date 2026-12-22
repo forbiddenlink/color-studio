@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.1](https://github.com/forbiddenlink/color-studio/compare/v1.4.0...v1.4.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** move parse5 to 8.1.1 for GHSA-wp8c-jm64-5g84 ([#142](https://github.com/forbiddenlink/color-studio/issues/142)) ([fa6f93c](https://github.com/forbiddenlink/color-studio/commit/fa6f93c583797348ab0d74461627f86084fb3880))
+
 ## [1.4.0](https://github.com/forbiddenlink/color-studio/compare/v1.3.1...v1.4.0) (2026-12-16)
 
 
