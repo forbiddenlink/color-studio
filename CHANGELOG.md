@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/forbiddenlink/color-studio/compare/v1.4.1...v1.4.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** raise postcss-selector-parser to 7.2.1 ([#145](https://github.com/forbiddenlink/color-studio/issues/145)) ([4f7be8c](https://github.com/forbiddenlink/color-studio/commit/4f7be8cae54749808790a780107c49f638c93d20))
+
 ## [1.4.1](https://github.com/forbiddenlink/color-studio/compare/v1.4.0...v1.4.1) (2026-12-22)
 
 
