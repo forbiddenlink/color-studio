@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/forbiddenlink/color-studio/compare/v1.4.2...v1.4.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **a11y:** let keyboards scroll the gradient code ([#150](https://github.com/forbiddenlink/color-studio/issues/150)) ([52f6cfa](https://github.com/forbiddenlink/color-studio/commit/52f6cfae40272892fdc3737db7f6d39aa540c156))
+
 ## [1.4.2](https://github.com/forbiddenlink/color-studio/compare/v1.4.1...v1.4.2) (2026-12-23)
 
 
