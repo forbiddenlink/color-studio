@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.4](https://github.com/forbiddenlink/color-studio/compare/v1.4.3...v1.4.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** require the patched ws 8.23.4 ([#152](https://github.com/forbiddenlink/color-studio/issues/152)) ([4c7c20c](https://github.com/forbiddenlink/color-studio/commit/4c7c20c81eba8ad19ce28c3c51b729e1dbc941ee))
+
 ## [1.4.3](https://github.com/forbiddenlink/color-studio/compare/v1.4.2...v1.4.3) (2026-12-31)
 
 
