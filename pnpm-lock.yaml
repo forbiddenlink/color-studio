@@ -30,7 +30,7 @@ overrides:
   source-map-js@1: '>=1.2.2 <2.0.0'
   compression@1: '>=1.8.2 <2.0.0'
   http-proxy-middleware: '>=4.2.2 <5'
-  ws: '>=8.23.0 <9'
+  ws: '>=8.23.4 <9'
   semver@7: '>=7.8.6 <8'
 
 importers:
@@ -2632,8 +2632,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -5091,7 +5091,7 @@ snapshots:
       schema-utils: 4.8.6(webpack@5.113.0)
     optionalDependencies:
       webpack: 5.113.0(postcss@8.5.28)(webpack-cli@7.3.3)
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -5121,7 +5121,7 @@ snapshots:
       serve-index: 1.9.2
       tinyglobby: 0.2.17
       webpack-dev-middleware: 8.7.1(webpack@5.113.0)
-      ws: 8.23.1
+      ws: 8.23.4
     optionalDependencies:
       webpack: 5.113.0(postcss@8.5.28)(webpack-cli@7.3.3)
       webpack-cli: 7.3.3(json5@2.2.3)(webpack-dev-server@6.2.0)(webpack@5.113.0)
@@ -5195,7 +5195,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   wsl-utils@1.0.1:
     dependencies:
